@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Card Memory Game", "Card Memory Game\Card Memory Game.csproj", "{B96A3F45-3F2D-489F-BFCB-30C7E15DEDB5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B96A3F45-3F2D-489F-BFCB-30C7E15DEDB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B96A3F45-3F2D-489F-BFCB-30C7E15DEDB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B96A3F45-3F2D-489F-BFCB-30C7E15DEDB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B96A3F45-3F2D-489F-BFCB-30C7E15DEDB5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3DE36D9A-2150-41CD-A82C-15CACB58BF74}
+	EndGlobalSection
+EndGlobal
